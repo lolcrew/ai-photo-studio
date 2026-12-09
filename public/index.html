@@ -1,31 +1,74 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111827">
+  <meta name="theme-color" content="#0b1020">
   <title>AI Photo Studio</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #111827;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    main { padding: 30px; }
-    h1 { font-size: 30px; }
-    p { color: #aab4c5; }
-  </style>
+  <link rel="stylesheet" href="/css/styles.css">
 </head>
+
 <body>
-  <main>
-    <h1>AI Photo Studio</h1>
-    <p>Your mobile AI photo editor is being built.</p>
-    <p>Powered by cloud processing.</p>
-  </main>
+
+<header>
+  <h1>✦ AI Photo Studio</h1>
+  <p>Your mobile cloud-powered image editor</p>
+</header>
+
+<main class="container">
+
+  <section class="panel">
+    <h2>Upload your photo</h2>
+    <div class="upload-area">
+      <h3>Choose an image</h3>
+      <p>Upload a photo from your Android gallery</p>
+      <input
+        type="file"
+        id="imageInput"
+        accept="image/jpeg,image/png,image/webp"
+      >
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Image preview</h2>
+    <div class="preview" id="preview">
+      <p>Your photo will appear here</p>
+    </div>
+
+    <div class="actions">
+      <button id="removeButton" class="secondary" disabled>
+        Remove photo
+      </button>
+      <button id="downloadButton" disabled>
+        Download photo
+      </button>
+    </div>
+
+    <p class="status" id="status">
+      Waiting for an image...
+    </p>
+  </section>
+
+  <section class="panel">
+    <h2>AI editing tools</h2>
+    <p>Cloud editing features will be connected in later phases.</p>
+    <div class="actions">
+      <button disabled>Remove background</button>
+      <button disabled>Replace background</button>
+      <button disabled>Remove object</button>
+      <button disabled>Upscale image</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AI Photo Studio · Version 1
+</footer>
+
+<script src="/js/app.js"></script>
+
 </body>
 </html>
